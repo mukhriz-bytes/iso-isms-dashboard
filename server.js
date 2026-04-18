@@ -8,7 +8,7 @@ const moment = require('moment');
 const { v4: uuidv4 } = require('uuid');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3002;
 
 // Security middleware (ISO 27001 A.14.1.3 - Security in development and support processes)
 app.use(helmet({
